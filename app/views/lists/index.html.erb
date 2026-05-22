@@ -1,0 +1,18 @@
+<h1> Welcome to the movies lists </h1>
+
+<h5>These are all the lists</h5>
+<ul>
+    <% @lists.each do |list|%>
+    <li><%= link_to list.name, list_path(list) %></li>
+    <% end %>
+</ul>
+<%= link_to "Make a new list", new_list_path%>
+
+
+<h5>These are all the movies</h5>
+<ul>
+    <% @movies.each do |movie|%>
+    <li><%= movie.title %></li>
+    <% end %>
+</ul>
+
